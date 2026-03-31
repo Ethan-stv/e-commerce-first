@@ -1,0 +1,1 @@
+SELECT * FROM fn_CreateProduct(@Name, @Description, @CategoryId, @Price, @PhotoUrl)

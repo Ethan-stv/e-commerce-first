@@ -1,0 +1,388 @@
+{
+  "header": {
+    "title_line1": "FIND CLOTHES",
+    "title_line2": "THAT MATCHES",
+    "title_line3": "YOUR STYLE",
+    "description": "Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.",
+    "shop_now": "Shop Now",
+    "stats": {
+      "brands_number": "200+",
+      "brands_label": "International Brands",
+      "products_number": "2,000+",
+      "products_label": "High-Quality Products",
+      "customers_number": "30,000+",
+      "customers_label": "Happy Customers"
+    },
+    "image_alt": "Man in fashion"
+  },
+  "navbar": {
+    "shop": "Shop",
+    "on_sale": "About us",
+    "new_arrivals": "Contacts",
+    "brands": "Delivery",
+    "search_placeholder": "Search for products...",
+    "cart": "Cart",
+    "sign_in": "Sign In",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "locale_label": "Language"
+  },
+  "arrivals": {
+    "new_arrivals": "NEW ARRIVALS",
+    "load_error": "Failed to load products. Please try again later.",
+    "no_image": "No image",
+    "show_less": "Show Less",
+    "view_all": "View All"
+  },
+  "customers": {
+    "our_customers": "OUR HAPPY CUSTOMERS",
+    "no_review": "No reviews available"
+  },
+  "footer": {
+    "newsletter": {
+      "titleLine1": "STAY UP TO DATE ABOUT",
+      "titleLine2": "OUR LATEST OFFERS",
+      "placeholder": "Enter your email address",
+      "button": "Subscribe to Newsletter"
+    },
+    "aboutSection": {
+      "title": "SHOP",
+      "description": "We have clothes that suit your style and which you're proud to wear. From women to men."
+    },
+    "social": {
+      "twitter": "Twitter",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "github": "Github"
+    },
+    "links": {
+      "company": {
+        "title": "COMPANY",
+        "about": "About",
+        "features": "Features",
+        "works": "Works",
+        "career": "Career"
+      },
+      "help": {
+        "title": "HELP",
+        "support": "Customer Support",
+        "delivery": "Delivery Details",
+        "terms": "Terms & Conditions",
+        "privacy": "Privacy Policy"
+      },
+      "faq": {
+        "title": "FAQ",
+        "account": "Account",
+        "deliveries": "Manage Deliveries",
+        "orders": "Orders",
+        "payments": "Payments"
+      },
+      "resources": {
+        "title": "RESOURCES",
+        "ebooks": "Free eBooks",
+        "tutorial": "Development Tutorial",
+        "blog": "How to - Blog",
+        "youtube": "YouTube Playlist"
+      }
+    },
+    "copyright": "Shop.co © 2000-2023, All Rights Reserved"
+  },
+  "productDetails": {
+    "breadcrumbs": {
+      "home": "Home",
+      "shop": "Shop",
+      "category": "T-shirts"
+    },
+    "noImage": "No image",
+    "noDescription": "No description available",
+    "selectColors": "Select Colors",
+    "chooseSize": "Choose Size",
+    "addToCart": "Add to Cart",
+    "quantity": {
+      "decrease": "Decrease quantity",
+      "increase": "Increase quantity"
+    },
+    "defaultColor": "Default",
+    "sizes": {
+      "S": "S",
+      "M": "M",
+      "L": "L",
+      "XL": "XL"
+    }
+  },
+  "reviews": {
+    "title": "Rating & Reviews",
+    "allReviews": "All Reviews",
+    "noReviews": "No reviews yet",
+    "loading": "Loading reviews...",
+    "error": "Error: {error}",
+    "sortOptions": {
+      "latest": "Latest",
+      "oldest": "Oldest",
+      "highest": "Highest Rating",
+      "lowest": "Lowest Rating"
+    },
+    "userPrefix": "User",
+    "writeReview": "Write a Review",
+    "loadMore": "Load More Reviews",
+    "postedOn": "Posted on {date}",
+    "verified": "Verified"
+  },
+  "maybe_like": {
+    "loading": "LOADING",
+    "title": "YOU MIGHT ALSO LIKE",
+    "error": "Failed to load products. Please try again later.",
+    "no_image": "No image"
+  },
+  "aboutPage": {
+    "title": "ABOUT US",
+    "paragraphs": {
+      "p1": "We are a passionate team of creators, developers, and innovators dedicated to building meaningful digital experiences. Our mission is to deliver high-quality solutions that not only solve problems, but also inspire and connect people.",
+      "p2": "Since our founding, we've always believed in the power of design and technology to create change. Whether we're building platforms, designing interfaces, or crafting content — we do it with heart, skill, and purpose.",
+      "p3": "Our team combines years of experience with a forward-thinking mindset. We constantly challenge ourselves to stay on the cutting edge of modern technologies and trends to ensure our clients and users receive the best possible results.",
+      "p4": "Collaboration is at the core of our culture. We believe great ideas come from listening deeply, working openly, and thinking boldly. Each project is a new opportunity to grow, to learn, and to push boundaries.",
+      "p5": "We're not just building products — we're shaping the future of how people interact with the digital world. Thank you for being a part of our journey.",
+      "p6": "Every member of our team brings something unique to the table. From different backgrounds, disciplines, and experiences — we thrive on diversity and curiosity. This makes our creative process richer and more powerful.",
+      "p7": "We value transparency, integrity, and long-term relationships. We don't just deliver a product and walk away. We support, improve, and grow with our clients and their users. Success for us means creating something that lasts and leaves a positive mark.",
+      "p8": "In a fast-paced world where trends come and go, we remain focused on what truly matters: quality, user experience, and meaningful impact. We choose purpose over flash, and value over hype.",
+      "p9": "Our vision is simple — to build a digital space where users feel understood, empowered, and inspired. We believe that even the smallest detail can shape the biggest impression, and that's why we obsess over getting things right.",
+      "p10": "From day one, our goal has been to create with intention. Whether we're designing interfaces or writing lines of code, everything we do is guided by our mission to serve people through technology.",
+      "p11": "Thank you for taking the time to learn more about us. We're excited for what the future holds — and we'd be honored to explore it with you."
+    }
+  },
+  "shopPage": {
+    "title": "Shop",
+    "breadcrumbs": {
+      "home": "Home",
+      "shop": "Shop"
+    },
+    "filters": {
+      "title": "Filters",
+      "categories": "Categories",
+      "priceRange": "Price Range",
+      "colors": "Colors",
+      "sizes": "Size",
+      "reset": "Reset Filters",
+      "apply": "Apply Filters",
+      "showFilters": "Filters"
+    },
+    "sort": {
+      "label": "Sort by:",
+      "popular": "Most Popular",
+      "priceLow": "Price: Low to High",
+      "priceHigh": "Price: High to Low"
+    },
+    "productCount": "Showing {filtered} of {total} Products",
+    "noProducts": "No products found matching your filters",
+    "product": {
+      "sizes": "Sizes: {sizes}",
+      "colors": "Colors: {colors}",
+      "noSizes": "Not specified",
+      "noColors": "Not specified"
+    },
+    "loading": "Loading..."
+  },
+  "cartPage": {
+    "breadcrumbs": {
+      "home": "Home",
+      "cart": "Cart"
+    },
+    "title": "Your cart",
+    "empty": {
+      "message": "Your cart is empty",
+      "continueShopping": "Continue Shopping"
+    },
+    "item": {
+      "size": "Size",
+      "color": "Color",
+      "price": "Price"
+    },
+    "actions": {
+      "removeItem": "Remove item",
+      "clearCart": "Clear Shopping Cart",
+      "decrease": "Decrease quantity",
+      "increase": "Increase quantity"
+    },
+    "summary": {
+      "title": "Order Summary",
+      "subtotal": "Subtotal",
+      "deliveryFee": "Delivery Fee",
+      "total": "Total",
+      "promoCode": "Promo Code",
+      "promoPlaceholder": "Enter promo code",
+      "apply": "Apply",
+      "applying": "Applying...",
+      "checkout": "Proceed to Checkout"
+    },
+    "alerts": {
+      "promoApplied": "Promo code \"{{code}}\" applied!",
+      "checkout": "Proceeding to checkout!"
+    },
+    "noImage": "No Image"
+  },
+  "login": {
+    "title": "Welcome",
+    "subtitle": "Sign in to your account",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "signInButton": "Sign In",
+    "signingIn": "Signing in...",
+    "backToHome": "Back to Home",
+    "invalidCredentials": "Invalid email or password",
+    "welcomeMessage": "Log in to continue your journey with us and explore more opportunities.",
+    "login": "Login",
+    "register": "Register"
+  },
+  "register": {
+    "title": "Registration",
+    "subtitle": "Create a new account",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Create a password",
+    "registerButton": "Register",
+    "registering": "Registering...",
+    "backToHome": "Back to Home",
+    "fillAllFields": "Please fill out all fields",
+    "registrationError": "Registration error. Please try again.",
+    "welcomeMessage": "Register to join the community",
+    "login": "Login",
+    "register": "Register"
+  },
+
+  "ContactPage": {
+    "title": "Contact Our Store",
+    "subtitle": "We're happy to help with any questions about our products and services.",
+
+    "info_section": {
+      "title": "Store Information",
+      "address_label": "Office Address",
+      "address": "123 Example Street, Baku, Azerbaijan",
+      "phones_label": "Phone Numbers",
+      "email_label": "Email",
+      "hours_label": "Working Hours",
+      "hours": {
+        "weekdays": "Mon-Fri: 9:00 AM - 6:00 PM",
+        "saturday": "Sat: 10:00 AM - 4:00 PM",
+        "sunday": "Sun: Closed"
+      }
+    },
+
+    "social_section": {
+      "title": "Follow Us"
+    },
+
+    "form": {
+      "title": "Send Us a Message",
+      "name_label": "Name",
+      "email_label": "Email",
+      "subject_label": "Subject",
+      "message_label": "Message",
+      "submit_button": "Send Message",
+      "success_message": "Your message has been sent! We'll contact you soon."
+    },
+
+    "map_section": {
+      "title": "Find Us on Map"
+    },
+
+    "additional_info": {
+      "title": "Additional Information",
+      "point1": "We provide 24/7 support for all our customers. Any questions regarding orders, payments, or returns will be resolved quickly and professionally.",
+      "point2": "We have a feedback system where every review is considered to improve our service quality and product range.",
+      "point3": "You can subscribe to our newsletter to receive the latest news, promotions, and discounts."
+    }
+  },
+  "review": {
+    "title": "Reviews",
+    "loading": "Loading reviews...",
+    "error": "Error: {error}",
+    "noReviews": "No reviews yet.",
+    "writeReview": "Write a review",
+    "allReviews": "All reviews",
+    "postedOn": "Posted on {date}",
+    "loadMore": "Load more",
+    "sortOptions": {
+      "latest": "Newest first",
+      "oldest": "Oldest first",
+      "highest": "Highest rating",
+      "lowest": "Lowest rating"
+    },
+    "modal": {
+      "yourName": "Your name",
+      "yourRating": "Your rating",
+      "yourReview": "Your review",
+      "namePlaceholder": "Enter your name",
+      "reviewPlaceholder": "Write your review here...",
+      "cancel": "Cancel",
+      "submit": "Submit"
+    }
+  },
+  "delivery": {
+    "title": "Delivery Information",
+    "howItWorks": {
+      "title": "How Our Delivery Works",
+      "steps": {
+        "1": "Place your order online or via our mobile app",
+        "2": "We process and prepare your items for shipment within 1-2 business days",
+        "3": "Your package is handed over to the delivery service",
+        "4": "Receive your order at the specified delivery address"
+      }
+    },
+    "shippingOptions": {
+      "title": "Shipping Options",
+      "standard": {
+        "title": "Standard Delivery",
+        "description": "Regular shipping with tracking information",
+        "time": "3-5 business days",
+        "cost": "Free for orders over $50, otherwise $5.99"
+      },
+      "express": {
+        "title": "Express Delivery",
+        "description": "Priority shipping for urgent orders",
+        "time": "1-2 business days",
+        "cost": "$12.99"
+      },
+      "international": {
+        "title": "International Delivery",
+        "description": "Worldwide shipping with customs handling",
+        "time": "7-14 business days",
+        "cost": "Varies by destination"
+      }
+    },
+    "deliveryTime": "Delivery time",
+    "cost": "Cost",
+    "returns": {
+      "title": "Returns & Exchanges",
+      "policy": "We accept returns within 30 days of purchase under the following conditions:",
+      "items": {
+        "1": "Items must be unused and in original packaging",
+        "2": "Proof of purchase is required",
+        "3": "Some items may be final sale (marked clearly on product page)"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "questions": {
+        "1": {
+          "question": "Can I track my order?",
+          "answer": "Yes, all orders come with tracking information sent to your email."
+        },
+        "2": {
+          "question": "What if I'm not home for delivery?",
+          "answer": "The carrier will leave a notice with instructions for pickup or redelivery."
+        },
+        "3": {
+          "question": "Do you ship to PO boxes?",
+          "answer": "Yes, we ship to PO boxes via standard delivery."
+        },
+        "4": {
+          "question": "How can I change my delivery address?",
+          "answer": "Contact us immediately if your order hasn't shipped yet. Address changes may not be possible once shipped."
+        }
+      }
+    }
+  }
+}

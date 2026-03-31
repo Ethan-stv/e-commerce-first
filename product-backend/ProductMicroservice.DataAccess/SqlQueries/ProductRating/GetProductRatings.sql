@@ -1,0 +1,1 @@
+SELECT * FROM fn_get_product_ratings(@ProductId::integer)

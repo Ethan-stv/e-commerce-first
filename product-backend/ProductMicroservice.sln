@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.Api", "ProductMicroservice.Api\ProductMicroservice.Api.csproj", "{2CFB93F5-8923-46C0-85B2-7FAC5152A821}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.Business", "ProductMicroservice.Business\ProductMicroservice.Business.csproj", "{16F9DB58-366C-4AE9-BFDD-635935787D60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.Contracts", "ProductMicroservice.Contracts\ProductMicroservice.Contracts.csproj", "{092607FF-B16E-4DBC-A9A5-98599AD949D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.DataAccess", "ProductMicroservice.DataAccess\ProductMicroservice.DataAccess.csproj", "{33A80DEA-90CF-481F-BC22-B6DAA6E63406}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.Domain", "ProductMicroservice.Domain\ProductMicroservice.Domain.csproj", "{4F048041-838C-4628-9A1C-16E0A6EE11F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.Infrastructure", "ProductMicroservice.Infrastructure\ProductMicroservice.Infrastructure.csproj", "{1F3CB316-C15A-4163-9A71-48354FB7A1A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductMicroservice.Tests", "ProductMicroservice.Tests\ProductMicroservice.Tests.csproj", "{EC2F9C21-0F98-4E4B-ADF0-0A0AE4EFCFD6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2CFB93F5-8923-46C0-85B2-7FAC5152A821}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CFB93F5-8923-46C0-85B2-7FAC5152A821}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CFB93F5-8923-46C0-85B2-7FAC5152A821}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CFB93F5-8923-46C0-85B2-7FAC5152A821}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16F9DB58-366C-4AE9-BFDD-635935787D60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16F9DB58-366C-4AE9-BFDD-635935787D60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16F9DB58-366C-4AE9-BFDD-635935787D60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16F9DB58-366C-4AE9-BFDD-635935787D60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{092607FF-B16E-4DBC-A9A5-98599AD949D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{092607FF-B16E-4DBC-A9A5-98599AD949D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{092607FF-B16E-4DBC-A9A5-98599AD949D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{092607FF-B16E-4DBC-A9A5-98599AD949D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33A80DEA-90CF-481F-BC22-B6DAA6E63406}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33A80DEA-90CF-481F-BC22-B6DAA6E63406}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33A80DEA-90CF-481F-BC22-B6DAA6E63406}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33A80DEA-90CF-481F-BC22-B6DAA6E63406}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F048041-838C-4628-9A1C-16E0A6EE11F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F048041-838C-4628-9A1C-16E0A6EE11F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F048041-838C-4628-9A1C-16E0A6EE11F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F048041-838C-4628-9A1C-16E0A6EE11F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F3CB316-C15A-4163-9A71-48354FB7A1A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F3CB316-C15A-4163-9A71-48354FB7A1A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F3CB316-C15A-4163-9A71-48354FB7A1A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F3CB316-C15A-4163-9A71-48354FB7A1A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC2F9C21-0F98-4E4B-ADF0-0A0AE4EFCFD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC2F9C21-0F98-4E4B-ADF0-0A0AE4EFCFD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC2F9C21-0F98-4E4B-ADF0-0A0AE4EFCFD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC2F9C21-0F98-4E4B-ADF0-0A0AE4EFCFD6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

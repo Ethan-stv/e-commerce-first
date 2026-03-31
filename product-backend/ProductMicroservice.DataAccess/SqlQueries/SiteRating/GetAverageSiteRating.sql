@@ -1,0 +1,1 @@
+SELECT * FROM fn_get_average_site_rating();

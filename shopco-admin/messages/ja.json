@@ -1,0 +1,387 @@
+{
+  "header": {
+    "title_line1": "あなたのスタイルに",
+    "title_line2": "マッチする服を",
+    "title_line3": "見つけましょう",
+    "description": "個性を引き出し、あなたのスタイルに合わせてデザインされた、多様なハンドクラフトの服を閲覧してください。",
+    "shop_now": "今すぐ購入",
+    "stats": {
+      "brands_number": "200以上",
+      "brands_label": "国際ブランド",
+      "products_number": "2,000以上",
+      "products_label": "高品質な商品",
+      "customers_number": "30,000以上",
+      "customers_label": "満足した顧客"
+    },
+    "image_alt": "おしゃれな男性"
+  },
+  "navbar": {
+    "shop": "ショップ",
+    "on_sale": "連絡先",
+    "new_arrivals": "新着商品",
+    "brands": "配達",
+    "search_placeholder": "商品を検索...",
+    "cart": "カート",
+    "sign_in": "サインイン",
+    "dashboard": "ダッシュボード",
+    "logout": "ログアウト",
+    "locale_label": "言語"
+  },
+  "arrivals": {
+    "new_arrivals": "新着商品",
+    "load_error": "商品の読み込みに失敗しました。後でもう一度お試しください。",
+    "no_image": "画像なし",
+    "show_less": "折りたたむ",
+    "view_all": "すべて見る"
+  },
+  "customers": {
+    "our_customers": "私たちの満足した顧客",
+    "no_review": "レビューはありません"
+  },
+  "footer": {
+    "newsletter": {
+      "titleLine1": "最新情報をいち早く",
+      "titleLine2": "お得な情報を受け取る",
+      "placeholder": "メールアドレスを入力",
+      "button": "ニュースレターを購読"
+    },
+    "aboutSection": {
+      "title": "ショップ",
+      "description": "あなたのスタイルに合った、着るのが誇らしくなるような服を取り揃えています。女性用から男性用まで。"
+    },
+    "social": {
+      "twitter": "ツイッター",
+      "facebook": "フェイスブック",
+      "instagram": "インスタグラム",
+      "github": "ギットハブ"
+    },
+    "links": {
+      "company": {
+        "title": "会社情報",
+        "about": "私たちについて",
+        "features": "特徴",
+        "works": "実績",
+        "career": "採用情報"
+      },
+      "help": {
+        "title": "ヘルプ",
+        "support": "カスタマーサポート",
+        "delivery": "配送詳細",
+        "terms": "利用規約",
+        "privacy": "プライバシーポリシー"
+      },
+      "faq": {
+        "title": "よくある質問",
+        "account": "アカウント",
+        "deliveries": "配送管理",
+        "orders": "注文",
+        "payments": "支払い"
+      },
+      "resources": {
+        "title": "リソース",
+        "ebooks": "無料電子書籍",
+        "tutorial": "開発チュートリアル",
+        "blog": "ハウツーブログ",
+        "youtube": "YouTubeプレイリスト"
+      }
+    },
+    "copyright": "Shop.co © 2000-2023, 全著作権所有"
+  },
+  "productDetails": {
+    "breadcrumbs": {
+      "home": "ホーム",
+      "shop": "ショップ",
+      "category": "Tシャツ"
+    },
+    "noImage": "画像なし",
+    "noDescription": "説明はありません",
+    "selectColors": "色を選択",
+    "chooseSize": "サイズを選択",
+    "addToCart": "カートに追加",
+    "quantity": {
+      "decrease": "数量を減らす",
+      "increase": "数量を増やす"
+    },
+    "defaultColor": "デフォルト",
+    "sizes": {
+      "S": "S",
+      "M": "M",
+      "L": "L",
+      "XL": "XL"
+    }
+  },
+  "reviews": {
+    "title": "評価とレビュー",
+    "allReviews": "すべてのレビュー",
+    "noReviews": "レビューはまだありません",
+    "loading": "レビューを読み込み中...",
+    "error": "エラー: {error}",
+    "sortOptions": {
+      "latest": "新しい順",
+      "oldest": "古い順",
+      "highest": "評価が高い順",
+      "lowest": "評価が低い順"
+    },
+    "userPrefix": "ユーザー",
+    "writeReview": "レビューを書く",
+    "loadMore": "さらに読み込む",
+    "postedOn": "{date} に投稿",
+    "verified": "確認済み"
+  },
+  "maybe_like": {
+    "loading": "読み込み中",
+    "title": "こちらもおすすめ",
+    "error": "商品の読み込みに失敗しました。後でもう一度お試しください。",
+    "no_image": "画像なし"
+  },
+  "aboutPage": {
+    "title": "私たちについて",
+    "paragraphs": {
+      "p1": "私たちは、意味のあるデジタル体験を構築することに情熱を注ぐクリエイター、開発者、革新者のチームです。問題を解決するだけでなく、人々をインスパイアし、つなげる高品質なソリューションを提供することが私たちの使命です。",
+      "p2": "創業以来、私たちはデザインとテクノロジーの力で変化を生み出すことを信じてきました。プラットフォームの構築、インターフェースの設計、コンテンツの作成においても、心、スキル、目的を持って取り組んでいます。",
+      "p3": "私たちのチームは、豊富な経験と先進的な考え方を兼ね備えています。最新の技術とトレンドの最先端にいるために常に自分自身に挑戦し、クライアントとユーザーに最高の結果を提供します。",
+      "p4": "協力は私たちの文化の核心です。深く耳を傾け、オープンに働き、大胆に考えることから素晴らしいアイデアが生まれると信じています。各プロジェクトは成長し、学び、境界を押し広げる新たな機会です。",
+      "p5": "私たちは単に製品を構築しているのではありません。人々がデジタル世界とどのように関わるかの未来を形作っています。私たちの旅に参加してくださり、ありがとうございます。",
+      "p6": "チームの各メンバーは、それぞれ独自のものを提供します。異なる背景、分野、経験から、多様性と好奇心を糧にしています。これにより、私たちの創造プロセスはより豊かで強力なものになります。",
+      "p7": "透明性、誠実さ、長期的な関係を重視しています。単に製品を納品して去るのではありません。クライアントとそのユーザーをサポートし、改善し、共に成長します。私たちにとっての成功とは、永続し、ポジティブな影響を残すものを作ることです。",
+      "p8": "トレンドが移り変わる速い世界においても、私たちは本当に重要なこと、つまり品質、ユーザー体験、意味のある影響に焦点を当て続けます。派手さよりも目的を、誇大広告よりも価値を選びます。",
+      "p9": "私たちのビジョンはシンプルです。ユーザーが理解され、力づけられ、インスパイアされると感じるデジタル空間を構築することです。最も小さな詳細でも最大の印象を形作ることができると信じており、だからこそ私たちは完璧を追求します。",
+      "p10": "初日から、私たちの目標は意図を持って創造することでした。インターフェースを設計するにせよ、コードを書くにせよ、すべては人々に奉仕するという使命に導かれています。",
+      "p11": "私たちについて知っていただく時間を取っていただき、ありがとうございます。これからの未来が楽しみであり、共に探求できることを光栄に思います。"
+    }
+  },
+  "shopPage": {
+    "title": "ショップ",
+    "breadcrumbs": {
+      "home": "ホーム",
+      "shop": "ショップ"
+    },
+    "filters": {
+      "title": "フィルター",
+      "categories": "カテゴリー",
+      "priceRange": "価格帯",
+      "colors": "色",
+      "sizes": "サイズ",
+      "reset": "フィルターをリセット",
+      "apply": "フィルターを適用",
+      "showFilters": "フィルター"
+    },
+    "sort": {
+      "label": "並び替え:",
+      "popular": "人気順",
+      "priceLow": "価格の安い順",
+      "priceHigh": "価格の高い順"
+    },
+    "productCount": "{filtered}件 / {total}件中",
+    "noProducts": "該当する商品が見つかりません",
+    "product": {
+      "sizes": "サイズ: {sizes}",
+      "colors": "色: {colors}",
+      "noSizes": "指定なし",
+      "noColors": "指定なし"
+    },
+    "loading": "読み込み中..."
+  },
+  "cartPage": {
+    "breadcrumbs": {
+      "home": "ホーム",
+      "cart": "カート"
+    },
+    "title": "あなたのカート",
+    "empty": {
+      "message": "カートは空です",
+      "continueShopping": "買い物を続ける"
+    },
+    "item": {
+      "size": "サイズ",
+      "color": "カラー",
+      "price": "価格"
+    },
+    "actions": {
+      "removeItem": "商品を削除",
+      "clearCart": "カートを空にする",
+      "decrease": "数量を減らす",
+      "increase": "数量を増やす"
+    },
+    "summary": {
+      "title": "注文概要",
+      "subtotal": "小計",
+      "deliveryFee": "配送料",
+      "total": "合計",
+      "promoCode": "プロモコード",
+      "promoPlaceholder": "プロモコードを入力",
+      "apply": "適用",
+      "applying": "適用中...",
+      "checkout": "購入手続きへ進む"
+    },
+    "alerts": {
+      "promoApplied": "プロモコード「{{code}}」が適用されました！",
+      "checkout": "購入手続きに進みます！"
+    },
+    "noImage": "画像なし"
+  },
+  "login": {
+    "title": "ようこそ",
+    "subtitle": "アカウントにサインインしてください",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "メールアドレスを入力してください",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "パスワードを入力してください",
+    "signInButton": "サインイン",
+    "signingIn": "サインイン中...",
+    "backToHome": "ホームに戻る",
+    "invalidCredentials": "メールアドレスかパスワードが違います",
+    "welcomeMessage": "続けるにはサインインして、さらなる機会を探りましょう。",
+    "login": "ログイン",
+    "register": "登録"
+  },
+  "register": {
+    "title": "登録",
+    "subtitle": "新しいアカウントを作成してください",
+    "emailLabel": "メール",
+    "emailPlaceholder": "メールアドレスを入力してください",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "パスワードを作成してください",
+    "registerButton": "登録",
+    "registering": "登録中...",
+    "backToHome": "ホームに戻る",
+    "fillAllFields": "すべての項目を入力してください",
+    "registrationError": "登録エラー。もう一度お試しください。",
+    "welcomeMessage": "コミュニティに参加するために登録してください",
+    "login": "ログイン",
+    "register": "登録"
+  },
+  "ContactPage": {
+    "title": "お問い合わせ",
+    "subtitle": "商品やサービスに関するご質問がございましたら、お気軽にお問い合わせください。",
+
+    "info_section": {
+      "title": "店舗情報",
+      "address_label": "オフィス住所",
+      "address": "アゼルバイジャン、バクー市、123 Example Street",
+      "phones_label": "電話番号",
+      "email_label": "メールアドレス",
+      "hours_label": "営業時間",
+      "hours": {
+        "weekdays": "月曜日～金曜日: 9:00 - 18:00",
+        "saturday": "土曜日: 10:00 - 16:00",
+        "sunday": "日曜日: 定休日"
+      }
+    },
+
+    "social_section": {
+      "title": "SNSでフォロー"
+    },
+
+    "form": {
+      "title": "メッセージを送信",
+      "name_label": "お名前",
+      "email_label": "メールアドレス",
+      "subject_label": "件名",
+      "message_label": "メッセージ内容",
+      "submit_button": "送信する",
+      "success_message": "メッセージを送信しました。近日中にご連絡いたします。"
+    },
+
+    "map_section": {
+      "title": "地図で見る"
+    },
+
+    "additional_info": {
+      "title": "追加情報",
+      "point1": "24時間365日、すべてのお客様をサポートいたします。注文、支払い、返品に関するご質問には迅速かつ専門的に対応いたします。",
+      "point2": "フィードバックシステムを導入しており、すべてのレビューをサービス品質と商品ラインナップの改善に役立てています。",
+      "point3": "最新ニュース、プロモーション、割引情報を受け取るためにニュースレターにご登録ください。"
+    }
+  },
+  "review": {
+    "title": "レビュー",
+    "loading": "レビューを読み込み中...",
+    "error": "エラー: {error}",
+    "noReviews": "まだレビューはありません",
+    "writeReview": "レビューを書く",
+    "allReviews": "すべてのレビュー",
+    "postedOn": "{date} に投稿",
+    "loadMore": "さらに読み込む",
+    "sortOptions": {
+      "latest": "新しい順",
+      "oldest": "古い順",
+      "highest": "評価が高い順",
+      "lowest": "評価が低い順"
+    },
+    "modal": {
+      "yourName": "あなたの名前",
+      "yourRating": "評価",
+      "yourReview": "レビュー内容",
+      "namePlaceholder": "名前を入力してください",
+      "reviewPlaceholder": "ここにレビューを書いてください...",
+      "cancel": "キャンセル",
+      "submit": "送信"
+    }
+  },
+   "delivery": {
+    "title": "配送情報",
+    "howItWorks": {
+      "title": "配送の流れ",
+      "steps": {
+        "1": "オンラインまたはモバイルアプリで注文",
+        "2": "1-2営業日以内に商品を発送準備",
+        "3": "配送業者に引き渡し",
+        "4": "指定住所で商品を受け取り"
+      }
+    },
+    "shippingOptions": {
+      "title": "配送オプション",
+      "standard": {
+        "title": "標準配送",
+        "description": "追跡情報付きの通常配送",
+        "time": "3-5営業日",
+        "cost": "5,000円以上は無料、それ以下は600円"
+      },
+      "express": {
+        "title": "速達配送",
+        "description": "緊急注文向け優先配送",
+        "time": "1-2営業日",
+        "cost": "1,300円"
+      },
+      "international": {
+        "title": "国際配送",
+        "description": "通関手続きを含む国際配送",
+        "time": "7-14営業日",
+        "cost": "配送先により異なります"
+      }
+    },
+    "deliveryTime": "配送時間",
+    "cost": "費用",
+    "returns": {
+      "title": "返品・交換",
+      "policy": "以下の条件で購入後30日以内に返品可能です:",
+      "items": {
+        "1": "未使用で元の包装であること",
+        "2": "購入証明が必要です",
+        "3": "一部最終価格商品は返品不可（商品ページに明記）"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "questions": {
+        "1": {
+          "question": "注文を追跡できますか？",
+          "answer": "はい、すべての注文に追跡情報がメールで送信されます。"
+        },
+        "2": {
+          "question": "配送時に不在の場合どうなりますか？",
+          "answer": "業者が不在票を残し、受け取り方法を案内します。"
+        },
+        "3": {
+          "question": "私書箱への配送は可能ですか？",
+          "answer": "はい、標準配送で私書箱へ配送可能です。"
+        },
+        "4": {
+          "question": "配送先住所を変更できますか？",
+          "answer": "発送前であればすぐにご連絡ください。発送後の変更は難しい場合があります。"
+        }
+      }
+    }
+  }
+}

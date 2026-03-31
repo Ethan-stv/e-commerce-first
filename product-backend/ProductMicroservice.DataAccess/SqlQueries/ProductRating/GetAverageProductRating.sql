@@ -1,0 +1,1 @@
+SELECT fn_get_average_product_rating(@ProductId::integer)

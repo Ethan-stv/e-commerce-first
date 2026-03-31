@@ -1,0 +1,1 @@
+SELECT * FROM fn_AddProductVariant(@ProductId, @SizeName, @ColorName, @Quantity, @Sku);

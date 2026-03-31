@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "XM7vwID+qtU=",
+  "success": true,
+  "projectFilePath": "/Users/khakverdiyev/product-backend/ProductMicroservice.Tests/ProductMicroservice.Tests.csproj",
+  "expectedPackageFiles": [
+    "/Users/khakverdiyev/.nuget/packages/microsoft.netcore.app.ref/8.0.18/microsoft.netcore.app.ref.8.0.18.nupkg.sha512",
+    "/Users/khakverdiyev/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.18/microsoft.aspnetcore.app.ref.8.0.18.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/bin/Debug/net8.0/ProductMicroservice.Tests.deps.json
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/bin/Debug/net8.0/ProductMicroservice.Tests.dll
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/bin/Debug/net8.0/ProductMicroservice.Tests.pdb
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.AssemblyInfoInputs.cache
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.AssemblyInfo.cs
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.csproj.CoreCompileInputs.cache
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.sourcelink.json
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.dll
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/refint/ProductMicroservice.Tests.dll
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ProductMicroservice.Tests.pdb
+/Users/atillaismayil/AykhansProject/product-backend/ProductMicroservice.Tests/obj/Debug/net8.0/ref/ProductMicroservice.Tests.dll
